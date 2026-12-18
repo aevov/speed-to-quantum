@@ -335,5 +335,5 @@ already published against itself, in its own words, at
 [`qnc-native/qns/ROADMAP.md:104`](https://github.com/aevov/quantum-lattice-cryptography/blob/bad8aa2111fd819be212930e69bfd6fa32abb6b5/qns/ROADMAP.md),
 [`thermics-repo/CONDITIONS.md:125`](https://github.com/aevov/thermics/blob/faac2e9f2c57a02be1c7f7c7f30fc9b8deed92d9/CONDITIONS.md)
 and
-[`opensi-repo/DESIGNATION.md:88`](https://github.com/aevov/opensi/blob/ae35f0997b60a81672ab951a0fd2ad0dbbafb71d/DESIGNATION.md).
+[`opensi-repo/DESIGNATION.md:88`](https://github.com/aevov/opensi/blob/aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5/DESIGNATION.md).
 They are quoted in `README.md` §7.

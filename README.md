@@ -335,7 +335,7 @@ these digests and compares bytes.
 | `aevov/physics-of-intelligence` | `physics-of-intelligence` | `5bd1efcb801d691a7f22a3f01e03b6b592aeb2dd` |
 | `aevov/neuronance-the-worlds-only-neurological-resonance-framework` | `neuronance` | `bc97ff9ce851ca10f17de251fe3cb4697756bd0b` |
 | `aevov/thermics` | `thermics-repo` | `faac2e9f2c57a02be1c7f7c7f30fc9b8deed92d9` |
-| `aevov/opensi` | `opensi-repo` | `ae35f0997b60a81672ab951a0fd2ad0dbbafb71d` |
+| `aevov/opensi` | `opensi-repo` | `aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5` |
 | `aevov/QLBM` | `qlbm-repo` | `a448da1d4caa57fff6956f34c4fa86720be455ed` |
 | `aevov/universal-brain-model` | `ubm-repo` | `38b6e91aab0afc002f01086ca1b5fabda2b50cf4` |
 | `aevov/openmeshwork` | `openmeshwork-repo` | `8c8374a0f6d7bc815e1113ccb6c6fe22385a116c` |
