@@ -1,0 +1,101 @@
+Licence terms for this repository
+
+Copyright (c) 2026 Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation.
+ORCID 0009-0002-9146-2587. Designation 2026-12-18, version 1.0.
+
+This repository distinguishes three classes of material: the documents, the checker that grades them,
+and the mechanisms they describe. The first two carry a licence, the third does not. It then states one
+thing about the licensed class that the estate's other records have not had to state, because the subject
+of this lane is a word other people have been selling for a decade: the designation is licensable and no
+speed advantage is claimed by it. Read each section before reusing anything.
+
+1. DOCUMENTS — CC BY 4.0
+
+The prose and tables in README.md, CONDITIONS.md, STATUS.md, papers/01-what-a-speed-claim-is.md,
+papers/02-prior-art.md and CITATION.bib are licensed under the Creative Commons Attribution 4.0
+International licence. The canonical text is at
+https://creativecommons.org/licenses/by/4.0/legalcode and the human-readable summary at
+https://creativecommons.org/licenses/by/4.0/deed.en
+
+You may copy, redistribute, adapt and build commercially on these documents on one condition:
+attribution. Credit as
+
+    Babatope Afolabi, "Speed to Quantum: the condition set a computational speed claim has to satisfy",
+    Aevov / WPWakanda LLC, 2026.
+    ORCID 0009-0002-9146-2587.
+
+and link to this repository. Where a term, result or record quoted here belongs to a third party,
+including the Mandelstam-Tamm and Margolus-Levitin bounds, Lloyd's and Bekenstein's device limits, the
+quantum-annealing comparison records named in papers/02-prior-art.md, and the Zenodo deposits cited, that
+party's own terms continue to apply to it. The bounds this record is written over are not this author's
+results and are not licensed here as though they were.
+
+2. CHECKER — CC BY 4.0
+
+check_speed.py is this record's verification path: it grades the file inventory, the condition rows, the
+status labels, the anchor lines the documents cite, the privacy boundary, the derived counts, the provenance
+of the estate's own 1.35 ms figure, and the date form. It carries the same licence as the documents, so a
+reader can rerun it against a clone and compare output. It is published to make the citations checkable, not
+as reference code for a citation tool.
+
+3. MECHANISMS — NOT LICENSED BY THIS REPOSITORY, AND THE DESIGNATION LICENSED SEPARATELY
+
+Nothing here grants any right to the executable material the documents describe. That includes the substrate
+layout and its step function, the phase register and its advance rule, the frequency-tuning lane and its
+measurement path, the control and readout implementation of any device, and every implementation detail of a
+running system in the Aevov estate. Those are trade secrets of WPWakanda LLC d/b/a Aevov Corporation.
+They are not published here or elsewhere in this account, and are available only under a written agreement.
+The estate's published position on this is stated in aevov/thermics README.md §6 and
+aevov/universal-brain-model paper 04 §8 as: concept and priority public, mechanism licensed.
+
+Within that split, the licensed subject of this lane is the designation: the condition set S-1 to S-5, their
+derivations, their thresholds, their separating tests and falsifiers, and the refusal each of them carries.
+That is what a licence under this section would grant terms over.
+
+One sentence bounds it, and it is the reason this lane can be licensed without overreaching. The designation
+is licensable; no speed advantage is claimed by it. Applying S-1 to S-5 to a claim is a reading anyone can
+perform, and the estate's own figures fail four of the five conditions as published
+(STATUS.md §2, papers/01-what-a-speed-claim-is.md §3). Nothing here asserts a right over the words "quantum
+speed", over benchmarking, or over any device's measured rate, and no row in this repository states that a
+base-20 carrier is faster than a binary one — README.md §8 states what twenty levels does buy and what it
+does not.
+
+4. PRIOR ART
+
+The phrase "Speed to Quantum" as a designation, the condition numbering S-1 to S-5, the separating tests and
+falsifiers in CONDITIONS.md, the eight-figure inventory in papers/01-what-a-speed-claim-is.md §3, and the
+bounding sentences in papers/02-prior-art.md are published here as prior art. Publication is not a grant of
+licence and not a waiver of any claim.
+
+The physics this designation is written over is published and earlier than anything in this estate.
+Mandelstam and Tamm 1945 (attribution only: no DOI and no reachable 1945 text), Bremermann 1962 (attribution
+only, for the same reason), Bekenstein 1981, Margolus and Levitin 1998, Lloyd 2000 and 2002, Ng and van Dam
+2005, Schumacher and Westmoreland 1997, Boixo et al. 2014, Markov 2014, Crosson and Harrow 2016, Isakov et al.
+2016, Deffner and Campbell 2017, Jordan 2017, Preskill 2018, Lee et al. 2018, Ness et al. 2021 and Zhu et al.
+2025. These are the eighteen rows of papers/02-prior-art.md §2 and §3, and every
+one of those dates is earlier than the estate's October 2023 seniority date, and README.md §5 uses them that
+way: the claim here is a standard for stating a rate, not a claim on the rate bounds. The earlier public
+statements of this author's own subject are the Zenodo deposits named in README.md §6 and the papers in
+aevov/auf-papers under papers-2026-10-12/.
+
+5. MATERIAL ABOUT TRADITIONS
+
+The framework this lane belongs to draws on a cosmological root that is not this author's invention, and no
+claim is made to own it. This repository's own terms are physical and metrological terms; where a term
+carries a normative concept from a tradition, the term is the author's formalisation and the concept belongs
+to the tradition, which is named as such. Nothing in the conditions of CONDITIONS.md is stated as a claim
+about a tradition or a people.
+
+6. NO WARRANTY
+
+The documents are provided as they are, without warranty of any kind, express or implied, to the extent
+permitted by applicable law. The statements about this estate's implementation depth are readings taken on
+2026-12-18 against surfaces that were open to the reader, and a surface that moves may move a verdict;
+STATUS.md names the date and the anchor of each read. The statements about third parties' systems describe
+their published material and are not claims about undisclosed internals: no row in
+papers/02-prior-art.md alleges access, copying or knowledge on anybody's part, and no row attributes a
+result to a named party beyond what that party's own publication states. Five reads in the estate's own
+published records are named in STATUS.md §4 rather than corrected here, because a record commit re-pins the
+downstream lanes that cite them.
+
+Contact: https://github.com/aevov
